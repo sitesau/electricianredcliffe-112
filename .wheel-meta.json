@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1180,
+  "structure": "umbrella",
+  "slug": "electricianredcliffe-112",
+  "project": "residential-electrician-redcliffe-myths-af4ec67c2992f41e61d680f",
+  "parent_t1_ref": "electricianredcliffe-155",
+  "node_role": "feeder",
+  "money_target": "electricianredcliffe.au",
+  "primary_kw": "residential electrician redcliffe myths",
+  "intended_url": "http://residential-electrician-redcliffe-myths-af4ec67c2992f41e61d680f.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "eefb0cea23e38638",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/residential-electrician-redcliffe-planning-guide-51422241bc735b/",
+      "anchor": "residential electrician redcliffe planning guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "exact"
+    }
+  ]
+}
